@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;  
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+body{
+    background: #000000;
+}
+
+/* NAVBAR */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #000000b1;
+    flex-wrap: wrap;
+}
+
+
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: #00e1ff;
+    text-shadow: 0 0 7px #db9191;
+}
+
+
+.menu{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu li a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+.menu li a:hover{
+    background: #00e1ff;
+    color: #000;
+    border-radius: 5px;
+}
+
+/* SECTION */
+.section{
+    background-color: #46d2f8c3;
+    padding: 40px 30px;
+}
+
+.section h2{
+    color: #000;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* CARD LAYOUT */
+.card-container{
+     
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.card{
+    text-align: center;
+    background: rgb(0, 0, 0);
+    padding: 15px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+.card:hover{
+    background: #41eff2c1;
+    color: #000;
+    border-radius: 15px;
+}
+
+
+
+.card img{
+    width: 100%;
+    border-radius: 6px;
+}
+
+.card h3{
+    margin: 12px 0;
+}
+
+/* BUTTON */
+.btn{
+    
+    background: #00b6ff;
+    padding: 10px 18px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    
+    background: #0086c7;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVE AREA */
+
+
+@media (max-width: 768px) {
+    .card{
+        width: 100%;
+    }
+
+    .navbar{
+       
+        justify-content: center;
+    }
+
+    .navbar .logo:hover{
+        color: #ffff;
+
+    }
+    
+
+}
+
+@media (max-width: 1200px){
+
+    .navbar{
+        justify-content: center;
+        color: #000;
+        background-color: rgb(90, 117, 240);
+    }
+    .logo{
+        text-shadow: none;
+        color: #000000;
+        font-size: 40px;
+        
+    }
+}
